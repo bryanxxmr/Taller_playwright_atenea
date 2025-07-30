@@ -1,0 +1,22 @@
+{
+  "name": "taller_playwright_atenea",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bryanxxmr/Taller_playwright_atenea.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/bryanxxmr/Taller_playwright_atenea/issues"
+  },
+  "homepage": "https://github.com/bryanxxmr/Taller_playwright_atenea#readme",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "@types/node": "^24.1.0"
+  }
+}
