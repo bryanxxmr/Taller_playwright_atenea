@@ -1,0 +1,9 @@
+{
+  "usuarioValido":
+    {
+      "nombre": "Kenny",
+      "apellido": "Mendo",
+      "email": "kennymendo@gmail.com",
+      "contraseña": "123456"
+    }
+}
